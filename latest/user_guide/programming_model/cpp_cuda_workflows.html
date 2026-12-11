@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 
 
@@ -9,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>C++ and CUDA Workflows &#8212; Warp 1.17.0.dev4</title>
+    <title>C++ and CUDA Workflows &#8212; Warp 1.21.0.dev0</title>
   
   
   
@@ -28,36 +27,37 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/nvidia-sphinx-theme.css?v=933278ad" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=21194238" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=ca94f457" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
 
 
-    <script src="../../_static/documentation_options.js?v=ca5ecce6"></script>
+    <script src="../../_static/documentation_options.js?v=6078d90f"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=fd10adb8"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/programming_model/cpp_cuda_workflows';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.20.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://nvidia.github.io/warp/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'latest';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/copy-page-source.js?v=f9064be3"></script>
 
     <link rel="icon" href="../../_static/favicon.png"/>
 
@@ -68,8 +68,9 @@
 
 
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="1.17.0.dev4" />
+  <meta name="docsearch:version" content="1.21.0.dev0" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -122,7 +123,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -146,11 +147,11 @@
       
     
     
-    <img src="../../_static/nvidia-logo-horiz-rgb-blk-for-screen.svg" class="logo__image only-light" alt="Warp 1.17.0.dev4 - Home"/>
-    <img src="../../_static/nvidia-logo-horiz-rgb-wht-for-screen.svg" class="logo__image only-dark pst-js-only" alt="Warp 1.17.0.dev4 - Home"/>
+    <img src="../../_static/nvidia-logo-horiz-rgb-blk-for-screen.svg" class="logo__image only-light" alt="Warp 1.21.0.dev0 - Home"/>
+    <img src="../../_static/nvidia-logo-horiz-rgb-wht-for-screen.svg" class="logo__image only-dark pst-js-only" alt="Warp 1.21.0.dev0 - Home"/>
   
   
-    <p class="title logo__title">Warp 1.17.0.dev4</p>
+    <p class="title logo__title">Warp 1.21.0.dev0</p>
   
 </a></div>
     
@@ -190,7 +191,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -201,15 +202,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -246,7 +247,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -255,7 +256,7 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -269,7 +270,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -290,11 +291,11 @@
       
     
     
-    <img src="../../_static/nvidia-logo-horiz-rgb-blk-for-screen.svg" class="logo__image only-light" alt="Warp 1.17.0.dev4 - Home"/>
-    <img src="../../_static/nvidia-logo-horiz-rgb-wht-for-screen.svg" class="logo__image only-dark pst-js-only" alt="Warp 1.17.0.dev4 - Home"/>
+    <img src="../../_static/nvidia-logo-horiz-rgb-blk-for-screen.svg" class="logo__image only-light" alt="Warp 1.21.0.dev0 - Home"/>
+    <img src="../../_static/nvidia-logo-horiz-rgb-wht-for-screen.svg" class="logo__image only-dark pst-js-only" alt="Warp 1.21.0.dev0 - Home"/>
   
   
-    <p class="title logo__title">Warp 1.17.0.dev4</p>
+    <p class="title logo__title">Warp 1.21.0.dev0</p>
   
 </a>
 
@@ -339,15 +340,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -395,17 +396,22 @@
 <li class="toctree-l1"><a class="reference internal" href="../compatibility.html">Compatibility &amp; Support</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basics.html">Basics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../runtime.html">Runtime</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../differentiability.html">Differentiability</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../differentiability.html">Differentiability</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../forward_mode_jets.html">Forward-mode jets</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../programming_model.html">Programming Model</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="generics.html">Generics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tiles.html">Tiles</a></li>
 <li class="toctree-l2"><a class="reference internal" href="code_generation.html">Code Generation</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">C++ and CUDA Workflows</a></li>
+<li class="toctree-l2 current active"><a aria-current="page" class="current reference internal" href="#">C++ and CUDA Workflows</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../interoperability.html">Interoperability</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../interoperability/pytorch.html">PyTorch Interoperability</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../interoperability/jax.html">JAX Interoperability</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../interoperability/array_function_overrides.html">Array Function Overrides</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../interoperability/cutile.html">cuTile Python Interoperability</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../execution_and_performance.html">Execution and Performance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -413,6 +419,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../execution_and_performance/memory_management.html">Memory Allocation and Access</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../execution_and_performance/profiling.html">Profiling</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../execution_and_performance/deterministic_execution.html">Deterministic Execution</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../execution_and_performance/reducing_compilation_and_startup_time.html">Reducing Compilation and Startup Time</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../configuration.html">Configuration</a></li>
@@ -429,7 +436,9 @@
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp.html">warp</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_autograd.html">warp.autograd</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_config.html">warp.config</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_experimental.html">warp.experimental</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_fem.html">warp.fem</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_geometry.html">warp.geometry</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_optim.html">warp.optim</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_render.html">warp.render</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../api_reference/warp_sparse.html">warp.sparse</a></li>
@@ -478,7 +487,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -496,10 +505,43 @@
       
         <div class="header-article-item">
 
+
+
 <div class="d-flex justify-content-end w-100">
-  <a href="../../_sources/user_guide/programming_model/cpp_cuda_workflows.rst.txt">
-    <i class="fa-solid fa-file-code"></i> View page source
-  </a>
+  <div class="btn-group copy-page-source pst-js-only" data-page-source-control role="group" aria-label="Page source">
+    <button
+      type="button"
+      class="btn btn-sm btn-outline-secondary"
+      data-copy-page-source
+      data-page-source-url="../../_sources/user_guide/programming_model/cpp_cuda_workflows.rst.txt"
+      disabled
+    >
+      <i class="fa-solid fa-copy" aria-hidden="true"></i>
+      <span data-copy-page-source-label>Copy source</span>
+    </button>
+    <button
+      type="button"
+      class="btn btn-sm btn-outline-secondary dropdown-toggle dropdown-toggle-split"
+      data-bs-toggle="dropdown"
+      aria-expanded="false"
+    >
+      <span class="visually-hidden">Page source options</span>
+    </button>
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li>
+        <a class="dropdown-item" href="../../_sources/user_guide/programming_model/cpp_cuda_workflows.rst.txt">
+          <i class="fa-solid fa-file-code" aria-hidden="true"></i>
+          View source
+        </a>
+      </li>
+    </ul>
+    <span class="visually-hidden" role="status" aria-live="polite" data-copy-page-source-status></span>
+  </div>
+  <noscript>
+    <a href="../../_sources/user_guide/programming_model/cpp_cuda_workflows.rst.txt">
+      <i class="fa-solid fa-file-code" aria-hidden="true"></i> View source
+    </a>
+  </noscript>
 </div>
 </div>
       
@@ -547,7 +589,7 @@ snippets are inserted into generated C++/CUDA, so they cannot call
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
 
-<span class="n">snippet</span> <span class="o">=</span> <span class="s2">&quot;out[tid] = x[tid] + 1.0f;&quot;</span>
+<span class="n">snippet</span> <span class="o">=</span> <span class="s2">"out[tid] = x[tid] + 1.0f;"</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">)</span>
@@ -561,7 +603,7 @@ snippets are inserted into generated C++/CUDA, so they cannot call
     <span class="n">increment</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">out</span><span class="p">,</span> <span class="n">tid</span><span class="p">)</span>
 
 
-<span class="n">device</span> <span class="o">=</span> <span class="s2">&quot;cpu&quot;</span>
+<span class="n">device</span> <span class="o">=</span> <span class="s2">"cpu"</span>
 <span class="n">x</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">)</span>
 <span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">increment_kernel</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="n">x</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">x</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">)</span>
@@ -577,7 +619,7 @@ one result per block.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
 
-<span class="n">snippet</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;</span>
+<span class="n">snippet</span> <span class="o">=</span> <span class="s2">"""</span>
 <span class="s2">    __shared__ int sum[128];</span>
 
 <span class="s2">    sum[tid] = arr[tid];</span>
@@ -593,7 +635,7 @@ one result per block.</p>
 <span class="s2">    if (tid == 0) {</span>
 <span class="s2">        out[0] = sum[0];</span>
 <span class="s2">    }</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    """</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">)</span>
@@ -607,9 +649,9 @@ one result per block.</p>
     <span class="n">reduce</span><span class="p">(</span><span class="n">arr</span><span class="p">,</span> <span class="n">out</span><span class="p">,</span> <span class="n">tid</span><span class="p">)</span>
 
 
-<span class="n">arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int32</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
-<span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
-<span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">reduce_kernel</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">128</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">arr</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span> <span class="n">block_dim</span><span class="o">=</span><span class="mi">128</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
+<span class="n">arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int32</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
+<span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">reduce_kernel</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">128</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">arr</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span> <span class="n">block_dim</span><span class="o">=</span><span class="mi">128</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -639,7 +681,7 @@ accessed.</p>
 <span class="n">CLUSTER_DIM</span> <span class="o">=</span> <span class="mi">4</span>
 <span class="n">BLOCK_DIM</span> <span class="o">=</span> <span class="mi">32</span>
 
-<span class="n">snippet</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;&quot;&quot;</span>
+<span class="n">snippet</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">"""</span>
 <span class="s2">    const unsigned int lane = threadIdx.x;</span>
 
 <span class="s2">    // Each block reduces its slice into a single shared-memory accumulator.</span>
@@ -649,16 +691,16 @@ accessed.</p>
 <span class="s2">    atomicAdd(&amp;s_partial, value);</span>
 <span class="s2">    __syncthreads();</span>
 
-<span class="s2">    // Cluster barrier: every block&#39;s s_partial is finalized and visible</span>
-<span class="s2">    // across the cluster&#39;s distributed shared memory.</span>
-<span class="s2">    asm volatile(&quot;barrier.cluster.arrive;&quot; ::: &quot;memory&quot;);</span>
-<span class="s2">    asm volatile(&quot;barrier.cluster.wait;&quot; ::: &quot;memory&quot;);</span>
+<span class="s2">    // Cluster barrier: every block's s_partial is finalized and visible</span>
+<span class="s2">    // across the cluster's distributed shared memory.</span>
+<span class="s2">    asm volatile("barrier.cluster.arrive;" ::: "memory");</span>
+<span class="s2">    asm volatile("barrier.cluster.wait;" ::: "memory");</span>
 
 <span class="s2">    unsigned int rank, num_blocks;</span>
-<span class="s2">    asm volatile(&quot;mov.u32 %0, </span><span class="si">%%</span><span class="s2">cluster_ctarank;&quot; : &quot;=r&quot;(rank));</span>
-<span class="s2">    asm volatile(&quot;mov.u32 %0, </span><span class="si">%%</span><span class="s2">cluster_nctarank;&quot; : &quot;=r&quot;(num_blocks));</span>
+<span class="s2">    asm volatile("mov.u32 %0, </span><span class="si">%%</span><span class="s2">cluster_ctarank;" : "=r"(rank));</span>
+<span class="s2">    asm volatile("mov.u32 %0, </span><span class="si">%%</span><span class="s2">cluster_nctarank;" : "=r"(num_blocks));</span>
 
-<span class="s2">    // Block 0 gathers every peer&#39;s partial sum via distributed shared memory.</span>
+<span class="s2">    // Block 0 gathers every peer's partial sum via distributed shared memory.</span>
 <span class="s2">    if (rank == 0 &amp;&amp; lane == 0) {</span>
 <span class="s2">        int total = 0;</span>
 <span class="s2">        for (unsigned int r = 0; r &lt; num_blocks; ++r) {</span>
@@ -669,10 +711,10 @@ accessed.</p>
 <span class="s2">    }</span>
 
 <span class="s2">    // Second barrier: no block exits (freeing its shared memory) until</span>
-<span class="s2">    // block 0 has finished reading every peer&#39;s accumulator.</span>
-<span class="s2">    asm volatile(&quot;barrier.cluster.arrive;&quot; ::: &quot;memory&quot;);</span>
-<span class="s2">    asm volatile(&quot;barrier.cluster.wait;&quot; ::: &quot;memory&quot;);</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    // block 0 has finished reading every peer's accumulator.</span>
+<span class="s2">    asm volatile("barrier.cluster.arrive;" ::: "memory");</span>
+<span class="s2">    asm volatile("barrier.cluster.wait;" ::: "memory");</span>
+<span class="s2">    """</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">)</span>
@@ -688,15 +730,15 @@ accessed.</p>
 
 <span class="c1"># One cluster of CLUSTER_DIM blocks: launch exactly CLUSTER_DIM * BLOCK_DIM threads.</span>
 <span class="n">n</span> <span class="o">=</span> <span class="n">CLUSTER_DIM</span> <span class="o">*</span> <span class="n">BLOCK_DIM</span>
-<span class="n">values</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int32</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
-<span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
+<span class="n">values</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int32</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
+<span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
 <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span>
     <span class="n">cluster_reduce_kernel</span><span class="p">,</span>
     <span class="n">dim</span><span class="o">=</span><span class="n">n</span><span class="p">,</span>
     <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">values</span><span class="p">],</span>
     <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span>
     <span class="n">block_dim</span><span class="o">=</span><span class="n">BLOCK_DIM</span><span class="p">,</span>
-    <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">,</span>
+    <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">,</span>
 <span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">numpy</span><span class="p">()[</span><span class="mi">0</span><span class="p">]))</span>
@@ -722,14 +764,14 @@ accumulates them into one 32-bit result.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
 
-<span class="n">snippet</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;&quot;&quot;</span>
+<span class="n">snippet</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">"""</span>
 <span class="s2">    unsigned int result;</span>
 <span class="s2">    unsigned int zero = 0;</span>
-<span class="s2">    asm(&quot;vabsdiff4.u32.u32.u32.add %0, %1, %2, %3;&quot;</span>
-<span class="s2">        : &quot;=r&quot;(result)</span>
-<span class="s2">        : &quot;r&quot;(a), &quot;r&quot;(b), &quot;r&quot;(zero));</span>
+<span class="s2">    asm("vabsdiff4.u32.u32.u32.add %0, %1, %2, %3;"</span>
+<span class="s2">        : "=r"(result)</span>
+<span class="s2">        : "r"(a), "r"(b), "r"(zero));</span>
 <span class="s2">    return result;</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    """</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">)</span>
@@ -754,10 +796,10 @@ accumulates them into one 32-bit result.</p>
 <span class="n">a_host</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">pack4</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">]),</span> <span class="n">pack4</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">128</span><span class="p">,</span> <span class="mi">255</span><span class="p">,</span> <span class="mi">13</span><span class="p">])],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">uint32</span><span class="p">)</span>
 <span class="n">b_host</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">pack4</span><span class="p">([</span><span class="mi">13</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">41</span><span class="p">,</span> <span class="mi">35</span><span class="p">]),</span> <span class="n">pack4</span><span class="p">([</span><span class="mi">255</span><span class="p">,</span> <span class="mi">120</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">15</span><span class="p">])],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">uint32</span><span class="p">)</span>
 
-<span class="n">a</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_host</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
-<span class="n">b</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">b_host</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_host</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">b_host</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
 <span class="n">out</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
-<span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">absdiff4_kernel</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cuda&quot;</span><span class="p">)</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">absdiff4_kernel</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">out</span><span class="p">],</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">)</span>
 
 <span class="c1"># [3 + 2 + 11 + 5, 255 + 8 + 255 + 2]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
@@ -778,10 +820,10 @@ the assembly reads or writes memory through pointers, add the appropriate
 <p>A native snippet can return a value when the Python stub declares a return type.
 Warp supports scalar, vector, matrix, quaternion, array, and fixed-array return
 types. Struct return values are not supported.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">"""</span>
 <span class="s2">    float sq = x * x;</span>
 <span class="s2">    return sq;</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    """</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">)</span>
@@ -796,7 +838,7 @@ types. Struct return values are not supported.</p>
 vector, matrix, quaternion, or struct values that should be mutated in place.
 Inside the native snippet, a <code class="docutils literal notranslate"><span class="pre">wp.ref[T]</span></code> parameter is visible as a C++/CUDA
 reference named after the Python parameter:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="s2">&quot;x = x + 5;&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="s2">"x = x + 5;"</span><span class="p">)</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">add_five</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">ref</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">int32</span><span class="p">]):</span>
     <span class="o">...</span>
 
@@ -819,7 +861,7 @@ parameter. Use <code class="docutils literal notranslate"><span class="pre">arra
 <code class="docutils literal notranslate"><span class="pre">wp.address_of(expr)</span></code> for local variables, array elements, components, or
 nested fields such as <code class="docutils literal notranslate"><span class="pre">wp.address_of(v.y)</span></code> and
 <code class="docutils literal notranslate"><span class="pre">wp.address_of(outers[i].inner.value)</span></code>:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="s2">&quot;*(float*)ptr += delta;&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="s2">"*(float*)ptr += delta;"</span><span class="p">)</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">add_to_ptr</span><span class="p">(</span><span class="n">ptr</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint64</span><span class="p">,</span> <span class="n">delta</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">):</span>
     <span class="o">...</span>
 
@@ -842,11 +884,11 @@ appropriate manual adjoint for the surrounding native operation.</p>
 <code class="docutils literal notranslate"><span class="pre">adj_snippet</span></code> that accumulates adjoints for the native operation. Adjoint
 variables use the <code class="docutils literal notranslate"><span class="pre">adj_</span></code> prefix, and return-value adjoints are named
 <code class="docutils literal notranslate"><span class="pre">adj_ret</span></code>.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">&quot;out[tid] = 2.0f * x[tid] + y[tid];&quot;</span>
-<span class="n">adj_snippet</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">"out[tid] = 2.0f * x[tid] + y[tid];"</span>
+<span class="n">adj_snippet</span> <span class="o">=</span> <span class="s2">"""</span>
 <span class="s2">    adj_x[tid] += 2.0f * adj_out[tid];</span>
 <span class="s2">    adj_y[tid] += adj_out[tid];</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    """</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="o">=</span><span class="n">snippet</span><span class="p">,</span> <span class="n">adj_snippet</span><span class="o">=</span><span class="n">adj_snippet</span><span class="p">)</span>
@@ -864,11 +906,11 @@ functions replay the original <code class="docutils literal notranslate"><span c
 effects that should not be repeated, such as mutating a counter with an atomic
 operation, provide <code class="docutils literal notranslate"><span class="pre">replay_snippet</span></code>. An empty string is a valid no-op replay
 snippet.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">snippet</span> <span class="o">=</span> <span class="s2">"""</span>
 <span class="s2">    int next_index = atomicAdd(counter, 1);</span>
 <span class="s2">    thread_values[tid] = next_index;</span>
-<span class="s2">    &quot;&quot;&quot;</span>
-<span class="n">replay_snippet</span> <span class="o">=</span> <span class="s2">&quot;&quot;</span>
+<span class="s2">    """</span>
+<span class="n">replay_snippet</span> <span class="o">=</span> <span class="s2">""</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">func_native</span><span class="p">(</span><span class="n">snippet</span><span class="p">,</span> <span class="n">replay_snippet</span><span class="o">=</span><span class="n">replay_snippet</span><span class="p">)</span>
@@ -891,6 +933,410 @@ arguments.</p></li>
 safety, and portability.</p></li>
 </ul>
 </section>
+</section>
+<section id="external-build-inputs">
+<h2>External Build Inputs<a class="headerlink" href="#external-build-inputs" title="Link to this heading">#</a></h2>
+<div class="admonition-experimental admonition">
+<p class="admonition-title">Experimental</p>
+<p>The external-compilation APIs described in this section are experimental
+and may change without deprecation in future releases. The registration
+functions live in <a class="reference internal" href="../../api_reference/warp_experimental_build.html#module-warp.experimental.build" title="warp.experimental.build"><code class="xref py py-mod docutils literal notranslate"><span class="pre">warp.experimental.build</span></code></a>, which must be imported
+explicitly.</p>
+</div>
+<p>Extra build inputs for a module can be grouped in
+<a class="reference internal" href="../../api_reference/_generated/warp.ModuleBuildOptions.html#warp.ModuleBuildOptions" title="warp.ModuleBuildOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">wp.ModuleBuildOptions</span></code></a>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">build_options</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ModuleBuildOptions</span><span class="p">(</span>
+    <span class="n">extra_cuda_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="n">my_cuda_include_dir</span><span class="p">],</span>
+    <span class="n">extra_cpu_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="n">my_cpu_include_dir</span><span class="p">],</span>
+    <span class="n">extra_cuda_preamble</span><span class="o">=</span><span class="s1">'#include "my_cuda_addon.h"'</span><span class="p">,</span>
+    <span class="n">extra_cpu_preamble</span><span class="o">=</span><span class="s1">'#include "my_cpu_addon.h"'</span><span class="p">,</span>
+    <span class="n">extra_build_dependencies</span><span class="o">=</span><span class="p">[</span><span class="n">my_cuda_addon_header</span><span class="p">,</span> <span class="n">my_cpu_addon_header</span><span class="p">],</span>
+<span class="p">)</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">set_module_options</span><span class="p">({</span><span class="s2">"extra_build_options"</span><span class="p">:</span> <span class="n">build_options</span><span class="p">})</span>
+</pre></div>
+</div>
+<p>The preambles are inserted after Warp’s own headers, but before codegen-only
+cast macros and the generated code. An external header may therefore use public
+Warp macros such as <code class="docutils literal notranslate"><span class="pre">CUDA_CALLABLE</span></code> and ordinary C++ function-style casts,
+and the generated kernels see everything the preamble declares. A preamble
+cannot define macros that Warp’s headers consume, because those are already
+included.</p>
+<p>Warp hashes the configured include-directory paths, but not the contents of
+headers resolved through them. List external headers and other build inputs in
+<code class="docutils literal notranslate"><span class="pre">extra_build_dependencies</span></code> so Warp also hashes their contents. Dependency
+contents are re-read whenever the module hash is recomputed — after
+<code class="docutils literal notranslate"><span class="pre">wp.set_module_options()</span></code> or in a new process — not on every launch.</p>
+<p>Changes to a <a class="reference internal" href="../../api_reference/_generated/warp.ModuleBuildOptions.html#warp.ModuleBuildOptions" title="warp.ModuleBuildOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">wp.ModuleBuildOptions</span></code></a> instance
+take effect when it is passed to <a class="reference internal" href="../../api_reference/_generated/warp.set_module_options.html#warp.set_module_options" title="warp.set_module_options"><code class="xref py py-func docutils literal notranslate"><span class="pre">wp.set_module_options()</span></code></a>. After modifying an instance, call
+<code class="docutils literal notranslate"><span class="pre">wp.set_module_options()</span></code> again so Warp invalidates the module’s cached
+compilation state.</p>
+<p>If more than one addon contributes build inputs, combine them without
+discarding earlier settings:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">current</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">get_module_options</span><span class="p">(</span><span class="n">kernel</span><span class="o">.</span><span class="n">module</span><span class="p">)[</span><span class="s2">"extra_build_options"</span><span class="p">]</span>
+<span class="k">if</span> <span class="n">current</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">current</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ModuleBuildOptions</span><span class="p">()</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">set_module_options</span><span class="p">(</span>
+    <span class="p">{</span><span class="s2">"extra_build_options"</span><span class="p">:</span> <span class="n">current</span><span class="o">.</span><span class="n">merged</span><span class="p">(</span><span class="n">addon_build_options</span><span class="p">)},</span>
+    <span class="n">module</span><span class="o">=</span><span class="n">kernel</span><span class="o">.</span><span class="n">module</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="external-native-value-types">
+<h2>External Native Value Types<a class="headerlink" href="#external-native-value-types" title="Link to this heading">#</a></h2>
+<p>External C++ value types can be used directly as kernel annotations, built-in
+arguments and return values, Warp struct fields, and array dtypes. Define the
+host ABI with <a class="reference external" href="https://docs.python.org/3/library/ctypes.html#ctypes.Structure" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ctypes.Structure</span></code></a> and register the same class:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ctypes</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp.experimental.build</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Color</span><span class="p">(</span><span class="n">ctypes</span><span class="o">.</span><span class="n">Structure</span><span class="p">):</span>
+    <span class="n">_fields_</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span><span class="s2">"r"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"g"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+    <span class="p">]</span>
+
+<span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_native_type</span><span class="p">(</span>
+    <span class="n">Color</span><span class="p">,</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"render::Color"</span><span class="p">,</span>
+    <span class="n">fields</span><span class="o">=</span><span class="p">{</span><span class="s2">"r"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="s2">"g"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">initializer</span><span class="o">=</span><span class="s2">"aggregate"</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>The exact C++ definition must be made visible using the module preamble and
+include-directory options above. Warp emits compile-time checks for standard
+layout, trivial copyability, size, and alignment. CPU and CUDA compilation
+also check each exposed member’s C++ type. CPU compilation checks every exposed
+field offset, while CUDA compilation checks each field size. Setting
+<code class="docutils literal notranslate"><span class="pre">initializer=&quot;aggregate&quot;</span></code> opts into ordered field construction such as
+<code class="docutils literal notranslate"><span class="pre">Color(r,</span> <span class="pre">g,</span> <span class="pre">b)</span></code> inside kernels. In this mode, <code class="docutils literal notranslate"><span class="pre">fields</span></code> must contain every
+ctypes field in declaration order. Without it, only default construction is
+available.</p>
+<p>Pass <code class="docutils literal notranslate"><span class="pre">fields=None</span></code> (the default) for an opaque type. Opaque values can cross
+kernel and registered built-in boundaries and can be stored in arrays, but
+their members and captured constants are not exposed. Warp does not manage
+resources referenced by opaque values; the external package remains
+responsible for their ownership and lifetime.</p>
+<p>Native value types do not automatically gain arithmetic or differentiation.
+Register operations explicitly with <a class="reference internal" href="../../api_reference/_generated/warp.experimental.build.add_builtin.html#warp.experimental.build.add_builtin" title="warp.experimental.build.add_builtin"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.experimental.build.add_builtin()</span></code></a>,
+and leave <code class="docutils literal notranslate"><span class="pre">requires_grad</span></code> disabled on Warp arrays containing native value types.</p>
+<p>A native value can provide context to a Warp function. For example, this helper
+uses a native <code class="docutils literal notranslate"><span class="pre">Color</span></code> without differentiating the color itself:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">scale_with_context</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Scale a differentiable value using a C++ Color."""</span>
+    <span class="k">return</span> <span class="n">color</span><span class="o">.</span><span class="n">r</span> <span class="o">*</span> <span class="n">value</span>
+</pre></div>
+</div>
+<p>Warp computes the derivative with respect to <code class="docutils literal notranslate"><span class="pre">value</span></code>; <code class="docutils literal notranslate"><span class="pre">color.r</span></code> has no
+gradient. This also works with Warp arrays of <code class="docutils literal notranslate"><span class="pre">Color</span></code> values and native value
+fields inside Warp structs. Ordinary floating-point fields in those Warp structs remain
+differentiable.</p>
+</section>
+<section id="external-function-signatures">
+<h2>External Function Signatures<a class="headerlink" href="#external-function-signatures" title="Link to this heading">#</a></h2>
+<p>Use <a class="reference internal" href="../../api_reference/_generated/warp.experimental.build.add_builtin.html#warp.experimental.build.add_builtin" title="warp.experimental.build.add_builtin"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.experimental.build.add_builtin()</span></code></a> to give an external C++ function
+a Python name, ordered argument types, and a return type. Omit the return type
+for C++ <code class="docutils literal notranslate"><span class="pre">void</span></code>. The returned handle supports positional and keyword calls.</p>
+<p>Use <code class="docutils literal notranslate"><span class="pre">wp.ref[T]</span></code> for a mutable C++ <code class="docutils literal notranslate"><span class="pre">T&amp;</span></code> argument. Given this header declaration:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="k">namespace</span><span class="w"> </span><span class="nn">my_addon</span><span class="w"> </span><span class="p">{</span>
+<span class="n">CUDA_CALLABLE</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">write</span><span class="p">(</span><span class="kt">float</span><span class="o">&amp;</span><span class="w"> </span><span class="n">output</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">value</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Register it in Python:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">write</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_builtin</span><span class="p">(</span>
+    <span class="s2">"my_addon_write"</span><span class="p">,</span>
+    <span class="p">{</span><span class="s2">"output"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">ref</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">],</span> <span class="s2">"value"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"my_addon::write"</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>Inside a kernel, pass an array element or a mutable local:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">write</span><span class="p">(</span><span class="n">output</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">value</span><span class="p">)</span>
+<span class="n">local</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+<span class="n">write</span><span class="p">(</span><span class="n">local</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>These calls update the original storage. If two reference arguments point to the
+same element, they see each other’s writes. A literal or temporary expression,
+such as <code class="docutils literal notranslate"><span class="pre">write(0.0,</span> <span class="pre">value)</span></code>, is rejected. Calls with mutable reference parameters require
+<code class="docutils literal notranslate"><span class="pre">enable_backward=False</span></code> unless protected by custom gradient and replay functions,
+as shown below.</p>
+<p>Overloads must differ in their ordered argument types. Changing only parameter
+names, return types, or reference qualifiers cannot distinguish a call and is
+rejected. Repeating an identical registration is allowed; changing an existing
+registration’s derivative settings is a conflict.</p>
+<section id="external-function-gradients">
+<h3>External Function Gradients<a class="headerlink" href="#external-function-gradients" title="Link to this heading">#</a></h3>
+<p>Warp does not infer derivatives from C++ headers. Choose one of these approaches:</p>
+<ul class="simple">
+<li><p>Supply a C++ adjoint and register the operation with <code class="docutils literal notranslate"><span class="pre">is_differentiable=True</span></code>.
+The example below uses a <code class="docutils literal notranslate"><span class="pre">float</span></code> input and return value.</p></li>
+<li><p>Wrap the operation in <a class="reference internal" href="../../api_reference/_generated/warp.func.html#warp.func" title="warp.func"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func()</span></code></a> and supply <a class="reference internal" href="../../api_reference/_generated/warp.func_grad.html#warp.func_grad" title="warp.func_grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func_grad()</span></code></a>
+to write the derivative in Warp. This also lets you pass native value types
+while differentiating ordinary Warp arguments.</p></li>
+</ul>
+<p>By default, external registrations are non-differentiable: no gradient flows
+through the call. The call can still run during backward replay. If it changes
+state, follow the replay guidance below.</p>
+<section id="supply-a-c-adjoint">
+<h4>Supply a C++ adjoint<a class="headerlink" href="#supply-a-c-adjoint" title="Link to this heading">#</a></h4>
+<p>Save the following header as <code class="docutils literal notranslate"><span class="pre">external_framework.h</span></code>. It supplies the forward
+operation and its derivative:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#pragma once</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">external_framework</span><span class="w"> </span><span class="p">{</span>
+
+<span class="n">CUDA_CALLABLE</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">square</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">CUDA_CALLABLE</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">adj_square</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="o">&amp;</span><span class="w"> </span><span class="n">adj_x</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">adj_result</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">adj_x</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">2.0f</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">adj_result</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Save this Python script as <code class="docutils literal notranslate"><span class="pre">external_framework_example.py</span></code> beside the header.
+Start by registering the C++ operation. Warp finds its derivative by adding
+<code class="docutils literal notranslate"><span class="pre">adj_</span></code> to the function name in the same C++ namespace:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp.experimental.build</span>
+
+<span class="n">square</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_builtin</span><span class="p">(</span>
+    <span class="s2">"external_framework_square"</span><span class="p">,</span>
+    <span class="n">input_types</span><span class="o">=</span><span class="p">{</span><span class="s2">"x"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">value_type</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"external_framework::square"</span><span class="p">,</span>
+    <span class="n">is_differentiable</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>Call it from a kernel:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_loss</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">],</span> <span class="n">loss</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">]):</span>
+<span class="w">    </span><span class="sd">"""Compute a scalar loss with the external square operation."""</span>
+    <span class="n">loss</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>Include the header in this kernel’s module:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">header</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">with_name</span><span class="p">(</span><span class="s2">"external_framework.h"</span><span class="p">)</span>
+<span class="n">build_options</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ModuleBuildOptions</span><span class="p">(</span>
+    <span class="n">extra_cpu_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">header</span><span class="o">.</span><span class="n">parent</span><span class="p">)],</span>
+    <span class="n">extra_cuda_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">header</span><span class="o">.</span><span class="n">parent</span><span class="p">)],</span>
+    <span class="n">extra_cpu_preamble</span><span class="o">=</span><span class="s1">'#include "external_framework.h"'</span><span class="p">,</span>
+    <span class="n">extra_cuda_preamble</span><span class="o">=</span><span class="s1">'#include "external_framework.h"'</span><span class="p">,</span>
+    <span class="n">extra_build_dependencies</span><span class="o">=</span><span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">header</span><span class="p">)],</span>
+<span class="p">)</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">set_module_options</span><span class="p">({</span><span class="s2">"extra_build_options"</span><span class="p">:</span> <span class="n">build_options</span><span class="p">},</span> <span class="n">module</span><span class="o">=</span><span class="n">compute_loss</span><span class="o">.</span><span class="n">module</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Record a launch and run backward. Append each of these blocks to the same script:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">device</span> <span class="o">=</span> <span class="s2">"cpu"</span>  <span class="c1"># Use "cuda:0" to run on a GPU.</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.0</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">,</span> <span class="n">requires_grad</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">loss</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">,</span> <span class="n">requires_grad</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">wp</span><span class="o">.</span><span class="n">Tape</span><span class="p">()</span> <span class="k">as</span> <span class="n">tape</span><span class="p">:</span>
+    <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span><span class="n">compute_loss</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">x</span><span class="p">],</span> <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">loss</span><span class="p">],</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">)</span>
+
+<span class="n">tape</span><span class="o">.</span><span class="n">backward</span><span class="p">(</span><span class="n">loss</span><span class="o">=</span><span class="n">loss</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Run <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">run</span> <span class="pre">python</span> <span class="pre">-i</span> <span class="pre">external_framework_example.py</span></code>, then inspect the forward
+result and gradient in the same Python session:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">loss</span><span class="o">.</span><span class="n">numpy</span><span class="p">())</span>
+<span class="go">[9.]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">grad</span><span class="o">.</span><span class="n">numpy</span><span class="p">())</span>
+<span class="go">[6.]</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">tape.backward()</span></code> calls <code class="docutils literal notranslate"><span class="pre">external_framework::adj_square</span></code> automatically. Its
+arguments are the original inputs, references to their gradients, and the
+return-value gradient (omitted for a <code class="docutils literal notranslate"><span class="pre">void</span></code> return). Use <code class="docutils literal notranslate"><span class="pre">+=</span></code> to accumulate
+into input gradients. Here the loss gradient is one, giving <code class="docutils literal notranslate"><span class="pre">dx</span> <span class="pre">=</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">3</span> <span class="pre">=</span> <span class="pre">6</span></code>.
+<code class="docutils literal notranslate"><span class="pre">CUDA_CALLABLE</span></code> makes the same header usable on CPU and CUDA.</p>
+</section>
+<section id="use-the-forward-result-in-an-adjoint">
+<h4>Use the forward result in an adjoint<a class="headerlink" href="#use-the-forward-result-in-an-adjoint" title="Link to this heading">#</a></h4>
+<p>Some C++ adjoints use the forward result. For example, the derivative of
+<code class="docutils literal notranslate"><span class="pre">sqrt(x)</span></code> is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">/</span> <span class="pre">(2</span> <span class="pre">*</span> <span class="pre">result)</span></code>. Register such a function with both
+<code class="docutils literal notranslate"><span class="pre">is_differentiable=True</span></code> and <code class="docutils literal notranslate"><span class="pre">adjoint_uses_forward_output=True</span></code>:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="n">CUDA_CALLABLE</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">root</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">wp</span><span class="o">::</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="n">CUDA_CALLABLE</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">adj_root</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">result</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="o">&amp;</span><span class="w"> </span><span class="n">adj_x</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">adj_result</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">adj_x</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">adj_result</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="p">(</span><span class="mf">2.0f</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">result</span><span class="p">);</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">root</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_builtin</span><span class="p">(</span>
+    <span class="s2">"external_framework_root"</span><span class="p">,</span>
+    <span class="p">{</span><span class="s2">"x"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"external_framework::root"</span><span class="p">,</span>
+    <span class="n">is_differentiable</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">adjoint_uses_forward_output</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>Place these definitions in the same <code class="docutils literal notranslate"><span class="pre">external_framework</span></code> namespace as the
+previous example. Warp recomputes <code class="docutils literal notranslate"><span class="pre">root(x)</span></code> during backward replay and passes
+that result after the original inputs, before the gradient arguments. It does
+not save the original forward result. The same rule applies to <a class="reference internal" href="../../api_reference/_generated/warp.grad.html#warp.grad" title="warp.grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.grad()</span></code></a>.
+This option requires a differentiable registration with a non-void return.</p>
+</section>
+<section id="provide-a-warp-gradient-and-safe-replay">
+<h4>Provide a Warp gradient and safe replay<a class="headerlink" href="#provide-a-warp-gradient-and-safe-replay" title="Link to this heading">#</a></h4>
+<p>Use <a class="reference internal" href="../../api_reference/_generated/warp.func_grad.html#warp.func_grad" title="warp.func_grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func_grad()</span></code></a> to define a wrapper’s derivative in Warp. The wrapper
+can accept native value types, such as <code class="docutils literal notranslate"><span class="pre">Color</span></code>, and differentiate ordinary Warp
+arguments, such as <code class="docutils literal notranslate"><span class="pre">float</span></code>. The native value itself has no gradient.</p>
+<p>For a wrapper that calls an external reference operation, also provide
+<a class="reference internal" href="../../api_reference/_generated/warp.func_replay.html#warp.func_replay" title="warp.func_replay"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func_replay()</span></code></a>. Backward execution may need to recompute forward values;
+repeating the original mutation could change data twice.</p>
+<p>Using <code class="docutils literal notranslate"><span class="pre">write</span></code> from above, define the forward operation, its derivative, and a
+replay that recomputes the result without the reference write:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@wp</span><span class="o">.</span><span class="n">func</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">square_with_native_write</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Square a value through an external reference write."""</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">write</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">x</span> <span class="o">*</span> <span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="nd">@wp</span><span class="o">.</span><span class="n">func_grad</span><span class="p">(</span><span class="n">square_with_native_write</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">square_grad</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">adj_ret</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Accumulate the square gradient."""</span>
+    <span class="n">wp</span><span class="o">.</span><span class="n">adjoint</span><span class="p">[</span><span class="n">x</span><span class="p">]</span> <span class="o">+=</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">x</span> <span class="o">*</span> <span class="n">adj_ret</span>
+
+<span class="nd">@wp</span><span class="o">.</span><span class="n">func_replay</span><span class="p">(</span><span class="n">square_with_native_write</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">square_replay</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Recompute the square without repeating the forward reference write."""</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="n">x</span>
+</pre></div>
+</div>
+<p>Put these callbacks on the function that contains the complete mutating
+operation. A callback on an inner function does not protect the ordinary forward
+body of an outer wrapper. A direct <a class="reference internal" href="../../api_reference/_generated/warp.grad.html#warp.grad" title="warp.grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.grad()</span></code></a> call uses the custom gradient
+without replaying the original function.</p>
+<p>Your wrapper must preserve any values needed to compute gradients and avoid
+unintended writes during replay. Custom callbacks may call external operations,
+but passing an array or a native value containing a pointer by value does not
+make the referenced data immutable. Warp rejects unprotected <code class="docutils literal notranslate"><span class="pre">wp.ref</span></code> replay; it cannot detect
+hidden writes through a C++ pointer.</p>
+</section>
+<section id="limits-when-differentiating-native-value-types">
+<h4>Limits when differentiating native value types<a class="headerlink" href="#limits-when-differentiating-native-value-types" title="Link to this heading">#</a></h4>
+<ul class="simple">
+<li><p>Registered C++ adjoints support ordinary Warp types. Mutable reference inputs,
+native value inputs or outputs, and Warp arrays containing native values require
+a <a class="reference internal" href="../../api_reference/_generated/warp.func_grad.html#warp.func_grad" title="warp.func_grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func_grad()</span></code></a> wrapper instead.</p></li>
+<li><p>A Warp function returning a native value can still propagate gradients through
+writes to ordinary Warp arrays. The native return value has no gradient.</p></li>
+<li><p>A function returning both native values and ordinary Warp values requires a
+custom <a class="reference internal" href="../../api_reference/_generated/warp.func_grad.html#warp.func_grad" title="warp.func_grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.func_grad()</span></code></a>. For <a class="reference internal" href="../../api_reference/_generated/warp.grad.html#warp.grad" title="warp.grad"><code class="xref py py-func docutils literal notranslate"><span class="pre">warp.grad()</span></code></a>, expose ordinary Warp
+outputs through a wrapper; native outputs cannot receive gradient seeds.</p></li>
+<li><p>A native snippet that takes or returns native value types needs an explicit
+C++ adjoint to participate in backward execution. This includes native values
+nested inside Warp structs or arrays, and snippets that return nothing but
+write to differentiable arrays. Use a no-op adjoint only when no derivative
+contribution is needed.</p></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="complete-addon-example">
+<h2>Complete Addon Example<a class="headerlink" href="#complete-addon-example" title="Link to this heading">#</a></h2>
+<p>An addon should register its types and built-ins when imported, then expose a
+small helper that applies its build inputs to the module containing the user’s
+kernels. For example, <code class="docutils literal notranslate"><span class="pre">my_addon.py</span></code> can contain:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ctypes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warp.experimental.build</span>
+
+<span class="n">include_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">"include"</span>
+<span class="n">header</span> <span class="o">=</span> <span class="n">include_dir</span> <span class="o">/</span> <span class="s2">"my_addon.h"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Color</span><span class="p">(</span><span class="n">ctypes</span><span class="o">.</span><span class="n">Structure</span><span class="p">):</span>
+    <span class="n">_fields_</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span><span class="s2">"r"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"g"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="n">ctypes</span><span class="o">.</span><span class="n">c_float</span><span class="p">),</span>
+    <span class="p">]</span>
+
+
+<span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_native_type</span><span class="p">(</span>
+    <span class="n">Color</span><span class="p">,</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"my_addon::Color"</span><span class="p">,</span>
+    <span class="n">fields</span><span class="o">=</span><span class="p">{</span><span class="s2">"r"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="s2">"g"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">initializer</span><span class="o">=</span><span class="s2">"aggregate"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">wp</span><span class="o">.</span><span class="n">experimental</span><span class="o">.</span><span class="n">build</span><span class="o">.</span><span class="n">add_builtin</span><span class="p">(</span>
+    <span class="s2">"my_addon_scale_color"</span><span class="p">,</span>
+    <span class="p">{</span><span class="s2">"value"</span><span class="p">:</span> <span class="n">Color</span><span class="p">,</span> <span class="s2">"factor"</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">},</span>
+    <span class="n">Color</span><span class="p">,</span>
+    <span class="n">native_name</span><span class="o">=</span><span class="s2">"my_addon::scale_color"</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">_build_options</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ModuleBuildOptions</span><span class="p">(</span>
+    <span class="n">extra_cuda_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="n">include_dir</span><span class="p">],</span>
+    <span class="n">extra_cpu_include_dirs</span><span class="o">=</span><span class="p">[</span><span class="n">include_dir</span><span class="p">],</span>
+    <span class="n">extra_cuda_preamble</span><span class="o">=</span><span class="s1">'#include "my_addon.h"'</span><span class="p">,</span>
+    <span class="n">extra_cpu_preamble</span><span class="o">=</span><span class="s1">'#include "my_addon.h"'</span><span class="p">,</span>
+    <span class="n">extra_build_dependencies</span><span class="o">=</span><span class="p">[</span><span class="n">header</span><span class="p">],</span>
+<span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">configure_module</span><span class="p">(</span><span class="n">module</span><span class="p">):</span>
+    <span class="n">current</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">get_module_options</span><span class="p">(</span><span class="n">module</span><span class="p">)[</span><span class="s2">"extra_build_options"</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">current</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">current</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ModuleBuildOptions</span><span class="p">()</span>
+    <span class="n">wp</span><span class="o">.</span><span class="n">set_module_options</span><span class="p">(</span>
+        <span class="p">{</span><span class="s2">"extra_build_options"</span><span class="p">:</span> <span class="n">current</span><span class="o">.</span><span class="n">merged</span><span class="p">(</span><span class="n">_build_options</span><span class="p">)},</span>
+        <span class="n">module</span><span class="o">=</span><span class="n">module</span><span class="p">,</span>
+    <span class="p">)</span>
+</pre></div>
+</div>
+<p>Users import the addon before compiling kernels that call its built-ins, and
+configure each kernel module before its first launch or AOT compilation:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">my_addon</span>
+
+
+<span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">scale_colors</span><span class="p">(</span><span class="n">colors</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="n">my_addon</span><span class="o">.</span><span class="n">Color</span><span class="p">],</span> <span class="n">factor</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
+    <span class="n">tid</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
+    <span class="n">colors</span><span class="p">[</span><span class="n">tid</span><span class="p">]</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">my_addon_scale_color</span><span class="p">(</span><span class="n">colors</span><span class="p">[</span><span class="n">tid</span><span class="p">],</span> <span class="n">factor</span><span class="p">)</span>
+
+
+<span class="n">my_addon</span><span class="o">.</span><span class="n">configure_module</span><span class="p">(</span><span class="n">scale_colors</span><span class="o">.</span><span class="n">module</span><span class="p">)</span>
+
+<span class="c1"># A normal wp.launch() now JIT-compiles with the addon's build inputs.</span>
+<span class="c1"># For external runtimes, AOT compilation returns the generated artifact.</span>
+<span class="n">artifacts</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">compile_aot_module</span><span class="p">(</span>
+    <span class="n">scale_colors</span><span class="o">.</span><span class="n">module</span><span class="p">,</span>
+    <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span><span class="p">,</span>
+    <span class="n">use_ptx</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>Registered built-in names share Warp’s global kernel namespace. Addons should
+use a package-specific prefix unless they intentionally add an overload to an
+existing Warp operation. Registrations are process-global and equivalent
+registrations are idempotent. Recreating a ctypes class on module reload does
+not make instances of the old and new Python classes interchangeable.</p>
 </section>
 <section id="ahead-of-time-c-cuda-workflows">
 <h2>Ahead-of-Time C++/CUDA Workflows<a class="headerlink" href="#ahead-of-time-c-cuda-workflows" title="Link to this heading">#</a></h2>
@@ -939,12 +1385,88 @@ CUDA. It loads recorded CPU kernel objects and replays the graph with
 Warp’s generated type support.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">warp/native/warp.h</span></code> declares the core Warp C API exported by the native
 library.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">warp/native/warp_clang.h</span></code> declares the experimental CPU block runtime
+binding, module loading, and symbol lookup API exported by <code class="docutils literal notranslate"><span class="pre">warp-clang</span></code>.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">warp/native/apic.h</span></code> declares the APIC graph loading and replay API used by
 <code class="docutils literal notranslate"><span class="pre">.wrp</span></code> graph consumers.</p></li>
 </ul>
 <p>Other files in <code class="docutils literal notranslate"><span class="pre">warp/native/</span></code> implement Warp’s runtime and kernel support
 library. They are useful when inspecting generated code, but the examples above
 are the recommended starting points for native host integration.</p>
+</section>
+<section id="native-library-linking-and-version-checks">
+<span id="native-library-linking"></span><h2>Native Library Linking and Version Checks<a class="headerlink" href="#native-library-linking-and-version-checks" title="Link to this heading">#</a></h2>
+<p>Windows wheels include <code class="docutils literal notranslate"><span class="pre">warp.lib</span></code> beside <code class="docutils literal notranslate"><span class="pre">warp.dll</span></code> and
+<code class="docutils literal notranslate"><span class="pre">warp-clang.lib</span></code> beside <code class="docutils literal notranslate"><span class="pre">warp-clang.dll</span></code>. At build time, link against the
+<code class="docutils literal notranslate"><span class="pre">.lib</span></code> import libraries and deploy the corresponding DLLs. This records
+load-time dependencies on the DLLs. On Linux and macOS, link the application
+against the Warp and warp-clang shared libraries at build time.</p>
+<p>Warp does not currently provide an official <code class="docutils literal notranslate"><span class="pre">find_package()</span></code> configuration.
+A consuming CMake project that knows the wheel’s package location can define
+ordinary imported targets. For example, the Windows targets can be defined as:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nb">set</span><span class="p">(</span><span class="s">WARP_PACKAGE_ROOT</span><span class="w"> </span><span class="s2">".../site-packages/warp"</span><span class="p">)</span>
+
+<span class="nb">add_library</span><span class="p">(</span><span class="s">Warp::runtime</span><span class="w"> </span><span class="s">SHARED</span><span class="w"> </span><span class="s">IMPORTED</span><span class="p">)</span>
+<span class="nb">set_target_properties</span><span class="p">(</span><span class="s">Warp::runtime</span><span class="w"> </span><span class="s">PROPERTIES</span>
+<span class="w">    </span><span class="s">IMPORTED_LOCATION</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/bin/warp.dll"</span>
+<span class="w">    </span><span class="s">IMPORTED_IMPLIB</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/bin/warp.lib"</span>
+<span class="w">    </span><span class="s">INTERFACE_INCLUDE_DIRECTORIES</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/native"</span>
+<span class="p">)</span>
+
+<span class="nb">add_library</span><span class="p">(</span><span class="s">Warp::clang</span><span class="w"> </span><span class="s">SHARED</span><span class="w"> </span><span class="s">IMPORTED</span><span class="p">)</span>
+<span class="nb">set_target_properties</span><span class="p">(</span><span class="s">Warp::clang</span><span class="w"> </span><span class="s">PROPERTIES</span>
+<span class="w">    </span><span class="s">IMPORTED_LOCATION</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/bin/warp-clang.dll"</span>
+<span class="w">    </span><span class="s">IMPORTED_IMPLIB</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/bin/warp-clang.lib"</span>
+<span class="w">    </span><span class="s">INTERFACE_INCLUDE_DIRECTORIES</span><span class="w"> </span><span class="s2">"${WARP_PACKAGE_ROOT}/native"</span>
+<span class="p">)</span>
+
+<span class="nb">target_link_libraries</span><span class="p">(</span><span class="s">my_app</span><span class="w"> </span><span class="s">PRIVATE</span><span class="w"> </span><span class="s">Warp::runtime</span><span class="w"> </span><span class="s">Warp::clang</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>On Linux and macOS, set <code class="docutils literal notranslate"><span class="pre">IMPORTED_LOCATION</span></code> to the corresponding <code class="docutils literal notranslate"><span class="pre">.so</span></code> or
+<code class="docutils literal notranslate"><span class="pre">.dylib</span></code> file and omit <code class="docutils literal notranslate"><span class="pre">IMPORTED_IMPLIB</span></code>.</p>
+<p>The native C APIs and <code class="docutils literal notranslate"><span class="pre">.wrp</span></code> format do not currently guarantee backward or
+forward compatibility across Warp releases. Build and deploy a native
+application with the headers, DLLs or other shared libraries, Windows import
+libraries, <code class="docutils literal notranslate"><span class="pre">.wrp</span></code> files, and companion module artifacts from the same Warp
+release. Mixing these artifacts across releases is unsupported, even when a
+particular combination happens to work. Check both linked libraries during
+startup before loading a graph or CPU module:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">"warp.h"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"warp_clang.h"</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;cstring&gt;</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">wp_init</span><span class="p">(</span><span class="n">WP_VERSION_STRING</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">strcmp</span><span class="p">(</span><span class="n">wp_warp_clang_version</span><span class="p">(),</span><span class="w"> </span><span class="n">WP_VERSION_STRING</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>Applications that load CPU object modules through <code class="docutils literal notranslate"><span class="pre">wp_load_obj()</span></code> must also
+bind the core Warp CPU block runtime after initialization and before loading
+the first object:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">wp_llvm_set_cpu_block_runtime</span><span class="p">(</span><span class="n">wp_cpu_block_runtime_get_api</span><span class="p">()))</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>These checks detect a library that reports a different Warp release, but they
+do not establish a stable ABI:</p>
+<ul class="simple">
+<li><p>The Windows loader may reject a missing DLL or symbol before <code class="docutils literal notranslate"><span class="pre">main()</span></code>, so
+runtime version checks cannot recover from that failure.</p></li>
+<li><p>An unchanged C symbol with a changed signature remains unsafe despite the
+version checks.</p></li>
+<li><p>Put the matching DLLs beside the executable or configure the DLL search path
+deliberately.</p></li>
+<li><p>Linking <code class="docutils literal notranslate"><span class="pre">warp-clang.lib</span></code> makes <code class="docutils literal notranslate"><span class="pre">warp-clang.dll</span></code> a startup dependency,
+even for a process that later replays only CUDA graphs.</p></li>
+<li><p>Both DLLs are included in the same Warp Windows distribution package, such
+as a wheel or conda package, but remain separate libraries.</p></li>
+<li><p>CPU APIC callers should include <code class="docutils literal notranslate"><span class="pre">warp_clang.h</span></code> for the runtime binding,
+module loading, and symbol lookup declarations instead of copying
+declarations from <code class="docutils literal notranslate"><span class="pre">clang.cpp</span></code>.</p></li>
+</ul>
 </section>
 <section id="related-topics">
 <h2>Related Topics<a class="headerlink" href="#related-topics" title="Link to this heading">#</a></h2>
@@ -998,7 +1520,7 @@ compilation.</p></li>
 
 
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1020,9 +1542,23 @@ compilation.</p></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-function-limitations">Native Function Limitations</a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#external-build-inputs">External Build Inputs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#external-native-value-types">External Native Value Types</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#external-function-signatures">External Function Signatures</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#external-function-gradients">External Function Gradients</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#supply-a-c-adjoint">Supply a C++ adjoint</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#use-the-forward-result-in-an-adjoint">Use the forward result in an adjoint</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#provide-a-warp-gradient-and-safe-replay">Provide a Warp gradient and safe replay</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#limits-when-differentiating-native-value-types">Limits when differentiating native value types</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#complete-addon-example">Complete Addon Example</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ahead-of-time-c-cuda-workflows">Ahead-of-Time C++/CUDA Workflows</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#api-capture-replay-from-c">API Capture Replay from C++</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#native-library-headers">Native Library Headers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#native-library-linking-and-version-checks">Native Library Linking and Version Checks</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#related-topics">Related Topics</a></li>
 </ul>
   </nav></div>
@@ -1058,8 +1594,8 @@ compilation.</p></li>
   
 
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
 
   <footer class="bd-footer">

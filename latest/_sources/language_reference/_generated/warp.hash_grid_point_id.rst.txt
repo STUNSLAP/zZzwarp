@@ -1,12 +1,14 @@
 ﻿warp.hash\_grid\_point\_id
 ==========================
 
-.. function:: warp._src.lang.hash_grid_point_id(id: uint64, index: int32) -> int
+.. currentmodule:: warp._src.lang
 
-   .. hlist::
-      :columns: 8
+.. function:: hash_grid_point_id(id: uint64, index: int32) -> int
 
-      * Kernel
+   .. wp-function-tags::
+      :kernel: true
+      :python: false
+      :differentiable: false
 
    Return the original point index stored at a given position in the :class:`warp.HashGrid`'s spatially-sorted order.
    
@@ -26,7 +28,7 @@
    .. testcode::
    
        @wp.kernel
-       def gather(grid_id: wp.uint64, pts: wp.array[wp.vec3], out: wp.array[wp.vec3]):
+       def gather(grid_id: wp.handle, pts: wp.array[wp.vec3], out: wp.array[wp.vec3]):
            i = wp.tid()
            # visit points in the grid's cell-sorted order for memory locality;
            # hash_grid_point_id maps sorted position i -> the original point index

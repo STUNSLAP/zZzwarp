@@ -1,12 +1,14 @@
 ﻿warp.mesh\_get\_point
 =====================
 
-.. function:: warp._src.lang.mesh_get_point(id: uint64, index: int32) -> vec3f
+.. currentmodule:: warp._src.lang
 
-   .. hlist::
-      :columns: 8
+.. function:: mesh_get_point(id: uint64, index: int32) -> vec3f
 
-      * Kernel
+   .. wp-function-tags::
+      :kernel: true
+      :python: false
+      :differentiable: false
 
    Look up the position of a face's vertex in the :class:`warp.Mesh`.
    
@@ -25,7 +27,7 @@
    .. testcode::
    
        @wp.kernel
-       def slot0(mesh_id: wp.uint64, out: wp.array[wp.vec3]):
+       def slot0(mesh_id: wp.handle, out: wp.array[wp.vec3]):
            out[0] = wp.mesh_get_point(mesh_id, 0)
    
        points = wp.array([[0,0,0],[1,0,0],[1,1,0],[0,1,0],[0,0,1],[1,0,1],[1,1,1],[0,1,1]], dtype=wp.vec3)
